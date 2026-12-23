@@ -1,8 +1,11 @@
 #EXTM3U
-#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/36XZcHgim0NlxT6y2we4twWZD4A.jpg" group-title="Netflix",Lucifer (2016)
-https://raw.githubusercontent.com/tokio14-dot/anime-cortos/refs/heads/main/Lucifer%20(2016)
+
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" group-title="Uncategorized",Tulsa King (2022)
 https://raw.githubusercontent.com/tokio14-dot/anime-cortos/refs/heads/main/Tulsa%20King%20(2022)
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/36XZcHgim0NlxT6y2we4twWZD4A.jpg" group-title="Netflix",Lucifer (2016)
+https://raw.githubusercontent.com/tokio14-dot/anime-cortos/refs/heads/main/Lucifer%20(2016)
+
 #EXTINF:-1 tvg-logo="https://media.themoviedb.org/t/p/w300_and_h450_face/t6Ub9GTbw6uwphRZQQiQlKim0vO.jpg" group-title="Uncategorized",Linternas (2026) latino
 https://raw.githubusercontent.com/Dante5910/Esto-solamente-es-una-prueba/refs/heads/main/Linternas
 #EXTINF:-1 tvg-id="pride.and.prejudice.2026.t1.e02.episodio" tvg-name="Pride and Prejudice (2026) T1 E02 - Episodio 2" tvg-logo="http://108.175.13.7/logo/cd8253593ab44ebc754642c0.png" group-title="Estrenos",Pride and Prejudice (2026) T1 E02 - Episodio 2
