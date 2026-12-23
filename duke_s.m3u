@@ -1,5 +1,6 @@
 #EXTM3U
-https://aandradem.github.io/ssiptv-catalogo/ssiptv/series/series-sbt/a-caverna-encantada/temporadas.m3u
+#EXTINF:-1 tvg-logo="http://archive.org/download/gonzalez-narvaez/3lpr1nc1p3.jpg" group-title="HBO Max",EL PRINCIPE DEL RAP
+http://archive.org/download/ns_20210520/prirap.m3u
 
 #EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" group-title="Uncategorized",Tulsa King (2022)
 https://raw.githubusercontent.com/tokio14-dot/anime-cortos/refs/heads/main/Tulsa%20King%20(2022)
