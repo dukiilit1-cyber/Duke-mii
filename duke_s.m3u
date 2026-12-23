@@ -1,4 +1,7 @@
 #EXTM3U
+
+#EXTINF:-1 tvg-logo="https://image.tmdb.org/t/p/original/rOYLWCdAifpUtPlTf1WHxyaxeMt.jpg" group-title="Uncategorized",Tulsa King (2022)
+https://raw.githubusercontent.com/tokio14-dot/anime-cortos/refs/heads/main/Tulsa%20King%20(2022)
 #EXTINF:-1 tvg-id="pride.and.prejudice.2026.t1.e02.episodio" tvg-name="Pride and Prejudice (2026) T1 E02 - Episodio 2" tvg-logo="http://108.175.13.7/logo/cd8253593ab44ebc754642c0.png" group-title="Estrenos",Pride and Prejudice (2026) T1 E02 - Episodio 2
 http://216.225.195.132/series/bbc0b322-2262-4d3e-9e45-e41944b39b78/52a0f2a3364d7295.mp4
 #EXTINF:-1 tvg-id="pride.and.prejudice.2026.t1.e02.episodio" tvg-name="Pride and Prejudice (2026) T1 E02 - Episodio 2" tvg-logo="http://108.175.13.7/logo/cd8253593ab44ebc754642c0.png" group-title="Estrenos",Pride and Prejudice (2026) T1 E02 - Episodio 2
