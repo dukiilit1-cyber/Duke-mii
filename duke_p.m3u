@@ -1,4 +1,7 @@
 #EXTM3U
+
+#EXTINF:-1  tvg-name="hopper operacion castor (2026)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR_6sEvJ9Ujg7-JpfG0TE3AJPrH4xiPNN-ha3FuWjUr7g&s=10" group-title="Estrenos",(2026)
+http://maxtvlatamplay.com:8080/movie/User3979796/t6TXK7x5DJLI/2301007.mkv
 #EXTINF:-1 tvg-id="8.2025" tvg-name="8 (2025)" tvg-logo="https://image.tmdb.org/t/p/original/AkMf1zuUxMgAe6V7At1rBMlhEuz.jpg" group-title="Estrenos",8 (2025)
 https://dl.dropbox.com/scl/fi/8gyfl4mcspp83gqmbg8uy/sociales.mp4?rlkey=naavfnocizbdci6qmihj8znpb&st=2ddnm7sa&dl=0
 #EXTINF:-1 tvg-id="13.d.as.13.noches.en.el.infierno.de.kabu" tvg-name="13 días 13 noches: en el infierno de Kabul (2025)" tvg-logo="https://image.tmdb.org/t/p/original/vb4HmgQmjCUBWeY1KvoX7bqYraL.jpg" group-title="Estrenos",13 días, 13 noches: en el infierno de Kabul (2025)
